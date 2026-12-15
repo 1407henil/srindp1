@@ -107,6 +107,31 @@ footer{border-top:1px solid var(--line);padding-block:1.75rem;font-size:.9rem;co
 </head>
 <body>
 
+  <style>
+.build-note{background:#0C0153;color:#fff;border-bottom:3px solid #C49A2A}
+.build-note-in{width:min(1080px,100% - 48px);margin-inline:auto;display:flex;flex-wrap:wrap;align-items:center;gap:.75rem 1rem;padding:.85rem 0}
+.build-note-icon{flex:none;display:grid;place-items:center;width:42px;height:42px;border-radius:50%;border:1.5px solid #C49A2A;color:#C49A2A}
+.build-note-icon svg{width:22px;height:22px}
+.build-note-text{flex:1 1 220px;line-height:1.45;font-size:.95rem;color:rgba(255,255,255,.85)}
+.build-note-text strong{display:block;color:#fff;font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:.8rem;margin-bottom:.1rem}
+.build-note a{flex:none;margin-left:auto;color:#fff;font-weight:600;font-size:.9rem;text-decoration:none;border:1px solid #C49A2A;border-radius:6px;padding:.5rem 1rem}
+.build-note a:hover{background:#C49A2A;color:#0C0153}
+@media (max-width:640px){.build-note a{margin-left:58px}}
+header{overflow:hidden}
+</style>
+<div class="build-note" role="note">
+  <div class="build-note-in">
+    <span class="build-note-icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 10V5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v5"/><path d="M14 6a6 6 0 0 1 6 6v3"/><path d="M4 15v-3a6 6 0 0 1 6-6"/><rect x="2" y="15" width="20" height="4" rx="1"/></svg>
+    </span>
+    <div class="build-note-text">
+      <strong>Website under construction</strong>
+      Our full website is on the way. Until then, here is S R Group in brief.
+    </div>
+    <a href="#contact">Contact us</a>
+  </div>
+</div>
+  
 <header>
   <div class="wrap top">
     <img class="logo" src="assets/sr-group.svg" width="252" height="144" alt="S R Group: S R Industries, S R Plast, S R Polymers">
