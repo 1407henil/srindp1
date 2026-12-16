@@ -1,4 +1,4 @@
-﻿const const CACHE = 'sr-upr-costing-v3';
+﻿const CACHE = 'sr-upr-costing-v3';
 const FILES = ['./', './index.html', './styles.css', './data.enc', './gate.js', './app.js', './manifest.webmanifest', './icon.svg'];
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(FILES)).then(() => self.skipWaiting()));
